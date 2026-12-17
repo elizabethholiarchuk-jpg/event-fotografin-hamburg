@@ -75,16 +75,60 @@ export default function DatenschutzPage({ lang }: { lang: Language }) {
                         </section>
 
                         <section className="flex flex-col gap-4">
-                            <h2 className="text-2xl font-semibold text-[var(--color-text-main)]">5. Web Analytics</h2>
+                            <h2 className="text-2xl font-semibold text-[var(--color-text-main)]">5. Analytics and advertising (only with your consent)</h2>
+                            <p>
+                                We only use the following services if you choose “Accept All” in the cookie banner. Before that, their scripts are not loaded and they set no cookies. The legal basis is your consent under Art. 6 para. 1 lit. a GDPR and § 25 para. 1 TDDDG. You can withdraw your consent at any time with effect for the future via “Cookie Settings” at the bottom of every page. The cookies of Google Analytics, Google Ads and Microsoft Clarity are then deleted from your browser.
+                            </p>
+                            {/* TODO(Liza): check that all three providers are certified under the EU-U.S. Data Privacy Framework (dataprivacyframework.gov) */}
+                            <p>
+                                Google, Microsoft and Vercel may transfer data to the USA. For the USA there is an adequacy decision of the EU Commission (EU-U.S. Data Privacy Framework, Art. 45 GDPR), under which these providers are certified.
+                            </p>
+
+                            <p><strong>Google Analytics</strong></p>
+                            <p>
+                                We use Google Analytics 4 to understand how visitors use our website: which pages are viewed and for how long, which page you came from, which device and browser you use and roughly which region you are in. The provider is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland.
+                            </p>
+                            {/* TODO(Liza): data retention = setting in GA4 → Admin → Data collection → Data retention (2 or 14 months) */}
+                            <p>
+                                Google Analytics sets the cookies “_ga” and “_ga_7BRFZ7TXGY” (stored for up to 2 years) to recognise your browser on later visits. According to Google, IP addresses are not stored in Google Analytics 4. The analytics data is kept in our Google account for at most 14 months.
+                            </p>
+                            <p>
+                                We use Google's consent mode. It passes your choice from the cookie banner on to Google. Without your consent, no Google service is loaded.
+                            </p>
+                            <p>
+                                More information: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-[var(--color-text-main)] underline hover:text-[var(--color-accent)] transition-colors">policies.google.com/privacy</a>
+                            </p>
+
+                            <p><strong>Google Ads</strong></p>
+                            {/* TODO(Liza): this describes the Google Ads tag from task 2 (not on the site yet). Which action counts as a conversion? */}
+                            <p>
+                                We run ads with Google Ads. If you come to our website through a Google ad, Google Ads conversion tracking measures whether you then, for example, send an inquiry through the contact form. This shows us which ads work. Google only reports totals to us, no names.
+                            </p>
+                            <p>
+                                For this, Google Ads may set the cookie “_gcl_au” (stored for 90 days). With your consent, Google may also use the data to show you personalised ads. The provider is Google Ireland Limited (address above).
+                            </p>
+                            <p>
+                                More information: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer" className="text-[var(--color-text-main)] underline hover:text-[var(--color-accent)] transition-colors">policies.google.com/technologies/ads</a>
+                            </p>
+
+                            <p><strong>Microsoft Clarity</strong></p>
+                            <p>
+                                We use Microsoft Clarity to see how visitors use our pages: mouse movements, clicks and scrolling are evaluated as heatmaps and session recordings. This shows us, for example, when a button is overlooked. The provider is Microsoft Ireland Operations Limited, One Microsoft Place, South County Business Park, Leopardstown, Dublin 18, Ireland.
+                            </p>
+                            {/* TODO(Liza): check Clarity → Settings → Masking: must mask form inputs (Balanced or Strict) */}
+                            <p>
+                                Clarity sets the cookies “_clck” (up to 1 year) and “_clsk” (1 day). Text you type into form fields is masked by Clarity and not recorded.
+                            </p>
+                            <p>
+                                More information: <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer" className="text-[var(--color-text-main)] underline hover:text-[var(--color-accent)] transition-colors">privacy.microsoft.com/privacystatement</a>
+                            </p>
+
                             <p><strong>Vercel Web Analytics</strong></p>
                             <p>
                                 We use the "Vercel Web Analytics" service provided by Vercel Inc. to analyze website usage. The service collects aggregated and anonymized data about visits and page views to help us better understand and optimize the use of our website.
                             </p>
                             <p>
                                 Vercel Web Analytics is configured so that <strong>no tracking cookies</strong> are stored on your device by default. Only pseudonymized hash values based on the IP address and the user agent are used to assign visits. These hash values rotate daily so that users cannot be permanently tracked over days.
-                            </p>
-                            <p>
-                                The use of this analysis tool is based exclusively on your explicit consent based on Art. 6 para. 1 lit. a GDPR. You can revoke this consent at any time via the cookie settings in the footer.
                             </p>
                         </section>
 
@@ -95,11 +139,18 @@ export default function DatenschutzPage({ lang }: { lang: Language }) {
                                 Our website partly uses so-called "cookies". Cookies do not cause any damage to your computer and do not contain viruses. They serve to make our offer more user-friendly, effective and secure. Cookies are small text files that are stored on your computer and saved by your browser.
                             </p>
                             <p>
-                                Most of the cookies we use are so-called "session cookies". They are automatically deleted after your visit. Other cookies remain stored on your device until you delete them (persistent cookies). We currently only use technically necessary cookies, without which the website would not function properly. The use of necessary cookies is based on the legitimate interest in the error-free provision of services (Art. 6 para. 1 lit. f GDPR).
+                                Without your consent, we only store what the website technically needs in your browser:
+                            </p>
+                            <ul className="list-disc pl-5 flex flex-col gap-2">
+                                <li><strong>“site_lang”</strong> (cookie, 1 year): the language you chose when you switched languages, so that you land on the right language version.</li>
+                                <li><strong>“cookie_consent”</strong> (local storage, until you delete it): your choice in the cookie banner and its date, so that you do not have to choose again on every page.</li>
+                            </ul>
+                            <p>
+                                The legal basis is § 25 para. 2 no. 2 TDDDG and Art. 6 para. 1 lit. f GDPR (our legitimate interest in a working website). All other cookies are only set by the services in section 5, and only with your consent.
                             </p>
                             <p><strong>Management via cookie settings</strong></p>
                             <p>
-                                Reading or storing information that is not strictly technically necessary (e.g. through extended performance tracking cookies) only takes place on this website if you have previously given us your explicit consent in accordance with Art. 6 para. 1 lit. a GDPR in conjunction with § 25 TTDSG.
+                                Reading or storing information that is not strictly technically necessary (e.g. by Google Analytics, Google Ads or Microsoft Clarity) only takes place on this website if you have previously given us your explicit consent in accordance with Art. 6 para. 1 lit. a GDPR in conjunction with § 25 para. 1 TDDDG.
                             </p>
                             <p>
                                 You can view, edit, or revoke your current privacy settings at any time with effect for the future via the "Cookie Settings" link in the footer of this website.
@@ -129,7 +180,7 @@ export default function DatenschutzPage({ lang }: { lang: Language }) {
                         </section>
 
                         <p className="text-sm mt-8 opacity-70">
-                            As of: February 2026
+                            As of: December 2026
                         </p>
                     </>
                 ) : (
@@ -200,16 +251,60 @@ export default function DatenschutzPage({ lang }: { lang: Language }) {
                         </section>
 
                         <section className="flex flex-col gap-4">
-                            <h2 className="text-2xl font-semibold text-[var(--color-text-main)]">5. Web Analytics</h2>
+                            <h2 className="text-2xl font-semibold text-[var(--color-text-main)]">5. Analyse und Werbung (nur mit Ihrer Einwilligung)</h2>
+                            <p>
+                                Die folgenden Dienste nutzen wir nur, wenn Sie im Cookie-Banner „Alle akzeptieren“ wählen. Vorher werden ihre Skripte nicht geladen und sie setzen keine Cookies. Rechtsgrundlage ist Ihre Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG. Sie können die Einwilligung jederzeit mit Wirkung für die Zukunft über „Cookie-Einstellungen“ unten auf jeder Seite widerrufen. Die Cookies von Google Analytics, Google Ads und Microsoft Clarity werden dann aus Ihrem Browser gelöscht.
+                            </p>
+                            {/* TODO(Liza): prüfen, ob alle drei Anbieter unter dem EU-U.S. Data Privacy Framework zertifiziert sind (dataprivacyframework.gov) */}
+                            <p>
+                                Google, Microsoft und Vercel können Daten in die USA übertragen. Für die USA gibt es einen Angemessenheitsbeschluss der EU-Kommission (EU-U.S. Data Privacy Framework, Art. 45 DSGVO), nach dem diese Anbieter zertifiziert sind.
+                            </p>
+
+                            <p><strong>Google Analytics</strong></p>
+                            <p>
+                                Wir nutzen Google Analytics 4, um zu verstehen, wie Besucher unsere Website nutzen: welche Seiten wie lange aufgerufen werden, von welcher Seite Sie kommen, mit welchem Gerät und Browser und ungefähr aus welcher Region. Anbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.
+                            </p>
+                            {/* TODO(Liza): Speicherdauer = Einstellung in GA4 → Verwaltung → Datenerhebung → Datenaufbewahrung (2 oder 14 Monate) */}
+                            <p>
+                                Google Analytics setzt die Cookies „_ga“ und „_ga_7BRFZ7TXGY“ (Speicherdauer bis zu 2 Jahre), um Ihren Browser bei späteren Besuchen wiederzuerkennen. Nach Angaben von Google werden IP-Adressen in Google Analytics 4 nicht gespeichert. Die Analysedaten werden in unserem Google-Konto höchstens 14 Monate aufbewahrt.
+                            </p>
+                            <p>
+                                Wir nutzen den Einwilligungsmodus von Google (Consent Mode). Er gibt Ihre Auswahl im Cookie-Banner an Google weiter. Ohne Ihre Einwilligung wird kein Google-Dienst geladen.
+                            </p>
+                            <p>
+                                Weitere Informationen: <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener noreferrer" className="text-[var(--color-text-main)] underline hover:text-[var(--color-accent)] transition-colors">policies.google.com/privacy</a>
+                            </p>
+
+                            <p><strong>Google Ads</strong></p>
+                            {/* TODO(Liza): beschreibt den Google-Ads-Tag aus Aufgabe 2 (noch nicht auf der Website). Welche Aktion zählt als Conversion? */}
+                            <p>
+                                Wir schalten Anzeigen über Google Ads. Wenn Sie über eine Google-Anzeige auf unsere Website kommen, misst das Conversion-Tracking von Google Ads, ob Sie danach z. B. eine Anfrage über das Kontaktformular senden. So sehen wir, welche Anzeigen funktionieren. Google teilt uns dabei nur Gesamtzahlen mit, keine Namen.
+                            </p>
+                            <p>
+                                Dafür kann Google Ads das Cookie „_gcl_au“ (Speicherdauer 90 Tage) setzen. Mit Ihrer Einwilligung darf Google die Daten auch nutzen, um Ihnen personalisierte Werbung zu zeigen. Anbieter ist Google Ireland Limited (Adresse siehe oben).
+                            </p>
+                            <p>
+                                Weitere Informationen: <a href="https://policies.google.com/technologies/ads?hl=de" target="_blank" rel="noopener noreferrer" className="text-[var(--color-text-main)] underline hover:text-[var(--color-accent)] transition-colors">policies.google.com/technologies/ads</a>
+                            </p>
+
+                            <p><strong>Microsoft Clarity</strong></p>
+                            <p>
+                                Wir nutzen Microsoft Clarity, um zu sehen, wie Besucher unsere Seiten bedienen: Mausbewegungen, Klicks und Scrollen werden als Heatmaps und Sitzungsaufzeichnungen ausgewertet. So erkennen wir z. B., wenn ein Button übersehen wird. Anbieter ist Microsoft Ireland Operations Limited, One Microsoft Place, South County Business Park, Leopardstown, Dublin 18, Irland.
+                            </p>
+                            {/* TODO(Liza): Clarity → Settings → Masking prüfen: Formulareingaben müssen maskiert sein (Balanced oder Strict) */}
+                            <p>
+                                Clarity setzt die Cookies „_clck“ (bis zu 1 Jahr) und „_clsk“ (1 Tag). Was Sie in Formularfelder eingeben, wird von Clarity maskiert und nicht aufgezeichnet.
+                            </p>
+                            <p>
+                                Weitere Informationen: <a href="https://privacy.microsoft.com/de-de/privacystatement" target="_blank" rel="noopener noreferrer" className="text-[var(--color-text-main)] underline hover:text-[var(--color-accent)] transition-colors">privacy.microsoft.com/privacystatement</a>
+                            </p>
+
                             <p><strong>Vercel Web Analytics</strong></p>
                             <p>
                                 Wir nutzen zur Analyse der Website-Nutzung den Dienst "Vercel Web Analytics" des Anbieters Vercel Inc. Der Dienst sammelt aggregierte und anonymisierte Daten über Besuche und Seitenaufrufe, um uns zu helfen, die Nutzung unserer Website besser zu verstehen und zu optimieren.
                             </p>
                             <p>
                                 Vercel Web Analytics ist so konfiguriert, dass standardmäßig <strong>keine Tracking-Cookies</strong> auf Ihrem Endgerät gespeichert werden. Es werden lediglich pseudonymisierte Hash-Werte auf Basis der IP-Adresse und des User-Agents genutzt, um Besuche zuzuordnen. Diese Hash-Werte rotieren täglich, sodass Nutzer nicht dauerhaft über Tage hinweg getrackt werden können.
-                            </p>
-                            <p>
-                                Die Nutzung dieses Analyse-Tools erfolgt ausschließlich mit Ihrer ausdrücklichen Einwilligung auf Grundlage von Art. 6 Abs. 1 lit. a DSGVO. Sie können diese Einwilligung jederzeit über die Cookie-Einstellungen im Footer widerrufen.
                             </p>
                         </section>
 
@@ -220,11 +315,18 @@ export default function DatenschutzPage({ lang }: { lang: Language }) {
                                 Unsere Website verwendet teilweise sogenannte "Cookies". Cookies richten auf Ihrem Rechner keinen Schaden an und enthalten keine Viren. Sie dienen dazu, unser Angebot nutzerfreundlicher, effektiver und sicherer zu machen. Cookies sind kleine Textdateien, die auf Ihrem Rechner abgelegt werden und die Ihr Browser speichert.
                             </p>
                             <p>
-                                Die meisten der von uns verwendeten Cookies sind so genannte "Session-Cookies". Sie werden nach Ende Ihres Besuchs automatisch gelöscht. Andere Cookies bleiben auf Ihrem Endgerät gespeichert, bis Sie diese löschen (persistente Cookies). Wir verwenden derzeit ausschließlich technisch notwendige Cookies, ohne die die Website nicht ordnungsgemäß funktionieren würde. Der Einsatz notwendiger Cookies basiert auf dem berechtigten Interesse an der fehlerfreien Bereitstellung der Dienste (Art. 6 Abs. 1 lit. f DSGVO).
+                                Ohne Ihre Einwilligung speichern wir in Ihrem Browser nur, was die Website technisch braucht:
+                            </p>
+                            <ul className="list-disc pl-5 flex flex-col gap-2">
+                                <li><strong>„site_lang“</strong> (Cookie, 1 Jahr): die Sprache, die Sie beim Sprachwechsel gewählt haben, damit Sie auf der richtigen Sprachversion landen.</li>
+                                <li><strong>„cookie_consent“</strong> (Local Storage, bis Sie es löschen): Ihre Auswahl im Cookie-Banner und deren Datum, damit Sie nicht auf jeder Seite neu wählen müssen.</li>
+                            </ul>
+                            <p>
+                                Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG und Art. 6 Abs. 1 lit. f DSGVO (unser berechtigtes Interesse an einer funktionierenden Website). Alle anderen Cookies setzen nur die Dienste aus Abschnitt 5, und nur mit Ihrer Einwilligung.
                             </p>
                             <p><strong>Verwaltung über Cookie-Einstellungen</strong></p>
                             <p>
-                                Ein Auslesen oder Speichern von Informationen, das nicht zwingend technisch notwendig ist (z. B. durch erweiterte Performance-Tracking-Cookies), findet auf dieser Website nur dann statt, wenn Sie uns zuvor Ihre ausdrückliche Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO i.V.m. § 25 TTDSG erteilt haben.
+                                Ein Auslesen oder Speichern von Informationen, das nicht zwingend technisch notwendig ist (z. B. durch Google Analytics, Google Ads oder Microsoft Clarity), findet auf dieser Website nur dann statt, wenn Sie uns zuvor Ihre ausdrückliche Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO i.V.m. § 25 Abs. 1 TDDDG erteilt haben.
                             </p>
                             <p>
                                 Sie können Ihre aktuellen Datenschutzeinstellungen jederzeit über den Link "Cookie-Einstellungen" im Footer dieser Website einsehen, bearbeiten oder Ihre zuvor erteilte Einwilligung mit Wirkung für die Zukunft widerrufen.
@@ -254,7 +356,7 @@ export default function DatenschutzPage({ lang }: { lang: Language }) {
                         </section>
 
                         <p className="text-sm mt-8 opacity-70">
-                            Stand: Februar 2026
+                            Stand: Dezember 2026
                         </p>
                     </>
                 )}
