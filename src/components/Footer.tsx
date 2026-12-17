@@ -100,7 +100,7 @@ export default function Footer() {
             <div className="max-w-[1120px] mx-auto px-6 md:px-10 mt-20">
                 <div className="pt-8 border-t border-[var(--color-border-hairline)] flex justify-between items-center text-xs text-[var(--color-text-muted)] font-light">
                     <p>© {new Date().getFullYear()} Liza Holiarchuk</p>
-                    <CookieSettingsButton />
+                    <CookieSettingsButton label={t.footer.cookieSettings} />
                 </div>
             </div>
         </footer>

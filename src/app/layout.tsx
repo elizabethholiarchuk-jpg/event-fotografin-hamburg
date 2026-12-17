@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CookieBanner from "@/components/CookieBanner";
 import Script from "next/script";
+import { CONSENT_DEFAULT_SCRIPT } from "@/lib/consent";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -57,27 +58,10 @@ export default function RootLayout({
   return (
     <html lang="de" className="scroll-smooth">
       <head>
-        {/* Google Analytics (GA4) */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-7BRFZ7TXGY"
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-7BRFZ7TXGY');
-          `}
-        </Script>
-        <Script id="clarity-script" strategy="afterInteractive">
-          {`
-            (function(c,l,a,r,i,t,y){
-                c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-                t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-                y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-            })(window, document, "clarity", "script", "viq9ol0bs0");
-          `}
+        {/* Consent Mode v2 defaults (all denied). Google Analytics, Clarity
+            and Vercel Analytics load only after consent, see CookieBanner. */}
+        <Script id="consent-default" strategy="beforeInteractive">
+          {CONSENT_DEFAULT_SCRIPT}
         </Script>
       </head>
       <body className={`${inter.variable} font-sans antialiased flex flex-col min-h-screen`}>

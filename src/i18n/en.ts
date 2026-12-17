@@ -279,14 +279,12 @@ export const en: Dictionary = {
     contactHeading: "Contact"
   },
   cookieBanner: {
-    title: "Cookie Settings",
-    desc: "We use cookies to optimize our website for you and to collect anonymous statistics.",
+    title: "Privacy Settings",
+    text: "We always use necessary cookies and storage so the website works. With “Accept All” you also allow Google Analytics, Microsoft Clarity and Vercel Analytics (statistics) as well as Google Ads (ad measurement and personalisation). Data may be transferred to the USA. With “Necessary” these services stay off. You can change your choice at any time via “Cookie Settings” at the bottom of the page.",
+    moreInfo: "More in our",
+    privacyLink: "Privacy Policy",
     necessary: "Necessary",
-    necessaryDesc: "These cookies are required for the basic functionality of the website.",
-    analytics: "Statistics",
-    analyticsDesc: "We use Microsoft Clarity to anonymously understand how our website is used.",
-    acceptAll: "Accept All",
-    acceptSelected: "Save Selection"
+    acceptAll: "Accept All"
   },
   notfound: {
     title: "Page Not Found",

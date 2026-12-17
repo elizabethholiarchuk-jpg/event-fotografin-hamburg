@@ -272,14 +272,12 @@ export const de = {
     contactHeading: "Kontakt"
   },
   cookieBanner: {
-    title: "Cookie-Einstellungen",
-    desc: "Wir nutzen Cookies, um unsere Website für Sie zu optimieren und anonyme Statistiken zu erheben.",
+    title: "Datenschutzeinstellungen",
+    text: "Notwendige Cookies und Speicher nutzen wir immer, damit die Website funktioniert. Mit „Alle akzeptieren“ erlauben Sie zusätzlich Google Analytics, Microsoft Clarity und Vercel Analytics (Statistik) sowie Google Ads (Erfolgsmessung und Personalisierung von Anzeigen). Dabei können Daten in die USA übertragen werden. Mit „Notwendig“ bleiben diese Dienste aus. Ihre Wahl können Sie jederzeit über „Cookie-Einstellungen“ unten auf der Seite ändern.",
+    moreInfo: "Mehr dazu in der",
+    privacyLink: "Datenschutzerklärung",
     necessary: "Notwendig",
-    necessaryDesc: "Diese Cookies sind für die Grundfunktionen der Website erforderlich.",
-    analytics: "Statistik",
-    analyticsDesc: "Wir nutzen Microsoft Clarity, um anonymisiert zu verstehen, wie unsere Website genutzt wird.",
-    acceptAll: "Alle akzeptieren",
-    acceptSelected: "Auswahl speichern"
+    acceptAll: "Alle akzeptieren"
   },
   notfound: {
     title: "Seite nicht gefunden",
